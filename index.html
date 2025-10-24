@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> E Commerce Shop </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+     <link rel="stylesheet" href="style.css">
+ 
+</head>
+<!-- HEADER -->
+  <header>
+    <div class="logo"> Logo </div>
+    <div class="header-right">
+      <div class="lang">EN <i class="fa-solid fa-angle-down"></i></div>
+      <i class="fa-solid fa-truck"></i>
+      <i class="fa-solid fa-bag-shopping"></i>
+      <i class="fa-solid fa-user"></i>
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="all-categories" id="catBtn"><i class="fa-solid fa-bars"></i> Categories</div>
+      <div class="dropdown" id="dropdownMenu">
+        <a href="#" data-sub="electronics">Electronics <i class="fa-solid fa-angle-right"></i></a>
+        <a href="#">Fashion <i class="fa-solid fa-angle-right"></i></a>
+        <a href="#">Furniture <i class="fa-solid fa-angle-right"></i></a>
+        <a href="#">Beauty & Health <i class="fa-solid fa-angle-right"></i></a>
+        <a href="#">Home & Kitchen <i class="fa-solid fa-angle-right"></i></a>
+        <a href="#">Decoration <i class="fa-solid fa-angle-right"></i></a>
+        <a href="#">Property <i class="fa-solid fa-angle-right"></i></a>
+        <a href="#">Job <i class="fa-solid fa-angle-right"></i></a>
+      </div>
+
+      <!-- Sub Menu for Electronics -->
+      <div class="sub-menu" id="electronics">
+        <div class="sub-items">
+          <a href="#">Mobile Phones</a>
+          <a href="#">Laptops & Computers</a>
+          <a href="#">TVs & Audio</a>
+          <a href="#">Cameras</a>
+        </div>
+        <div class="sub-img">
+          <img src="ceo.png" alt="Electronics">
+        </div>
+      </div>
+    </div>
+
+    <div class="navbar-right">
+      <a href="#">Electronics</a>
+      <a href="#">Fashion</a>
+      <a href="#">Furniture</a>
+      <a href="#">Beauty & Health</a>
+      <a href="#">Home & Kitchen</a>
+      <a href="#">Decoration</a>
+      <a href="#">Property</a>
+      <a href="#">Job</a>
+    </div>
+  </nav>
+
+  <!-- SEARCH BAR and head carosol -->
+  <div class="hero-carousol">
+    <div class="carousel small" id="leftCarousel">
+      <div class="slides">
+        <div class="slide" style="background-image:url('lcaro1.png')"></div>
+        <div class="slide" style="background-image:url('lcaro2.png')"></div>
+        <div class="slide" style="background-image:url('lcaro3.png')"></div>
+      </div>
+      <button class="ctrl left">❮</button>
+      <button class="ctrl right">❯</button>
+      <div class="dots"></div>
+    </div>
+
+    <div class="carousel large" id="midCarousel">
+      <div class="slides">
+        <div class="slide" style="background-image:url('caro1.png')"></div>
+        <div class="slide" style="background-image:url('caro2.png')"></div>
+        <div class="slide" style="background-image:url('caro3.png')"></div>
+		<div class="slide" style="background-image:url('caro4.png')"> </div>
+      </div>
+
+      <!-- Search Bar Overlay -->
+      <div class="search-overlay">
+        <i class="fa-solid fa-magnifying-glass" id="searchIcon"></i>
+        <input type="text" id="searchInput" placeholder="Search for products...">
+        <i class="fa-solid fa-camera" id="cameraIcon"></i>
+        <i class="fa-solid fa-microphone" id="voiceIcon"></i>
+      </div>
+
+      <button class="ctrl left">❮</button>
+      <button class="ctrl right">❯</button>
+      <div class="dots"></div>
+    </div>
+
+    <div class="carousel small" id="rightCarousel">
+      <div class="slides">
+        <div class="slide" style="background-image:url('rcaro1.png')"></div>
+        <div class="slide" style="background-image:url('rcaro2.png')"></div>
+        <div class="slide" style="background-image:url('rcaro3.png')"></div>
+      </div>
+      <button class="ctrl left">❮</button>
+      <button class="ctrl right">❯</button>
+      <div class="dots"></div>
+    </div>
+  </div>
+
+  <!-- ===== MOBILE: Single Carousel with All Slides ===== -->
+  <div class="mobile-carousel" id="mobileCarousel">
+    <div class="slides">
+      <div class="slide" style="background-image:url('lcaro1.png')"></div>
+      <div class="slide" style="background-image:url('lcaro2.png')"></div>
+      <div class="slide" style="background-image:url('lcaro3.png')"></div>
+    </div>
+
+    <!-- Search Bar Overlay -->
+    <div class="search-overlay">
+      <i class="fa-solid fa-magnifying-glass" id="searchIconMobile"></i>
+      <input type="text" id="searchInputMobile" placeholder="Search for products...">
+      <i class="fa-solid fa-camera" id="cameraIconMobile"></i>
+      <i class="fa-solid fa-microphone" id="voiceIconMobile"></i>
+    </div>
+
+    <button class="ctrl left">❮</button>
+    <button class="ctrl right">❯</button>
+    <div class="dots"></div>
+  </div>
+
+
+
+
+  <!-- 3 Product Decoration Card Section start-->
+  <h2>Lighting Products Discoount off 20% </h2>
+<div class="container" id="lighting-container"></div>
+  <!--3 Product Card Section ends--> 
+  
+  
+
+  
+   <!-- 3Perfume Product Card Section start-->
+  <h2> Perfume and Fragrance New Collection Aavailable </h2>
+<div class="container" id="perfume-container"></div>
+  <!-- 3 Perfume Product Card Section ends-->
+  
+  
+  
+   <!-- brands start-->
+  <div class="brand-container"> 
+  <h2>Top Brands</h2>
+
+  <div class="slider-container">
+    <div class="arrow left">&#10094;</div>
+
+    <div class="brand-track" id="brandTrack">
+      <div class="brand-card"><img src="brands1.png" alt="Apple"></div>
+      <div class="brand-card"><img src="brands2.png" alt="Samsung"></div>
+      <div class="brand-card"><img src="brands3.png" alt="Sony"></div>
+      <div class="brand-card"><img src="brands4.png" alt="HP"></div>
+      <div class="brand-card"><img src="brands5.png" alt="Lenovo"></div>
+      <div class="brand-card"><img src="brands6.png" alt="Xiaomi"></div>
+      <div class="brand-card"><img src="brands7.png" alt="Honor"></div>
+      <div class="brand-card"><img src="brands8.png" alt="Hisense"></div>
+      <div class="brand-card"><img src="brands9.png" alt="Huawei"></div>
+      <div class="brand-card"><img src="brands10.png" alt="LG"></div>
+      <div class="brand-card"><img src="brands11.png" alt="Microsoft"></div>
+      <div class="brand-card"><img src="brands12.png" alt="ASUS"></div>
+    </div>
+
+    <div class="arrow right">&#10095;</div>
+  </div>
+   </div>
+
+  <div class="dots" id="dots"></div>
+  <!-- brands ends-->
+  
+  
+  
+  
+  
+  <!-- ceo section start -->
+  
+  <div class="ceo-container">
+    <div class="ceo-inner">
+      <!-- Text content - ALWAYS ON LEFT -->
+      <div class="ceo-content">
+        <h2>Message From CEO</h2>
+        
+        <p><strong>B2BDUBAI24.COM</strong> was created in 2024 at the aim of to serve Gulf Country by IT venture company in domestic E-Commerce. It has since evolved along with the internet. Furthermore, we have set our eyes on the growing Middle-East market over the past decade.</p>
+      </div>
+
+      <!-- Image section - ALWAYS ON RIGHT -->
+      <div class="ceo-image">
+        <img src="ceo.png" alt="CEO portrait">
+      </div>
+    </div>
+  </div>  
+    <!-- ceo section ends -->
+  
+  
+
+
+  <!-- Footer Section starts-->
+  <div class="sub-footer">
+    <div class="sub-footer-container">
+      <div class="sub-footer-about">
+        <h3>ABOUT B2BDUBAI24.COM</h3>
+        <p>We are a real estate agency that will help you find the best residence you dream of.</p>
+      </div>
+      <div class="sub-footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="sub-footer-contact">
+        <h3>Contact Us</h3>
+        <p><i class="fas fa-map-marker-alt"> </i> 123 Street, New York, USA</p>
+        <p><i class="fas fa-phone"> </i> +012 345 67890</p>
+        <p><i class="fas fa-envelope"> </i> info@b2bdubai24.com</p>
+      </div>
+      <div class="sub-footer-social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Sitemap</a>
+      <a href="#">Manage cookies</a>
+      <a href="#">Do not share my personal info</a>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-tiktok"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-twitch"></ion-icon></a>
+      <a href="#"><ion-icon name="logo-github"></ion-icon></a>
+
+      <!-- Notification icon with badge -->
+      <a href="#">
+        <ion-icon name="notifications-outline"></ion-icon>
+        <span class="badge">3</span>
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <p> &copy; 2025 b2bdubai24.com ||  All Rights Reserved© </p>
+    </div>
+  </footer>
+  <!-- Footer Section ends-->
+  
+  <!-- Ionicons Script -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  
+  <script>
+    const catBtn = document.getElementById("catBtn");
+    const dropdownMenu = document.getElementById("dropdownMenu");
+    const subMenu = document.getElementById("electronics");
+
+    let hideTimer;
+
+    // Toggle dropdown
+    catBtn.addEventListener("click", () => {
+      dropdownMenu.style.display =
+        dropdownMenu.style.display === "flex" ? "none" : "flex";
+      clearTimeout(hideTimer);
+      startHideTimer();
+    });
+
+    dropdownMenu.addEventListener("mouseenter", () => clearTimeout(hideTimer));
+    dropdownMenu.addEventListener("mouseleave", startHideTimer);
+
+    // Submenu show on hover
+    dropdownMenu.querySelector("[data-sub='electronics']").addEventListener("mouseenter", () => {
+      subMenu.style.display = "flex";
+      clearTimeout(hideTimer);
+    });
+
+    subMenu.addEventListener("mouseenter", () => clearTimeout(hideTimer));
+    subMenu.addEventListener("mouseleave", startHideTimer);
+
+    function startHideTimer() {
+      hideTimer = setTimeout(() => {
+        dropdownMenu.style.display = "none";
+        subMenu.style.display = "none";
+      }, 3000);
+    }
+  </script>
+  
+  <script>
+    function initCarousel(id, interval=4000){
+      const el = document.getElementById(id);
+      const slides = el.querySelector('.slides');
+      const total = slides.children.length;
+      const dotsBox = el.querySelector('.dots');
+      let index = 0;
+
+      // Create dots
+      for(let i=0;i<total;i++){
+        const dot=document.createElement('div');
+        dot.className='dot'+(i===0?' active':'');
+        dot.addEventListener('click',()=>goTo(i));
+        dotsBox.appendChild(dot);
+      }
+      const dots=[...dotsBox.children];
+
+      function goTo(i){
+        index=(i+total)%total;
+        slides.style.transform=`translateX(-${index*100}%)`;
+        dots.forEach((d,j)=>d.classList.toggle('active',j===index));
+      }
+      el.querySelector('.ctrl.left').onclick=()=>goTo(index-1);
+      el.querySelector('.ctrl.right').onclick=()=>goTo(index+1);
+
+      // autoplay
+      let timer=setInterval(()=>goTo(index+1),interval);
+      el.addEventListener('mouseenter',()=>clearInterval(timer));
+      el.addEventListener('mouseleave',()=>timer=setInterval(()=>goTo(index+1),interval));
+    }
+
+    // Initialize all carousels
+    initCarousel('leftCarousel');
+    initCarousel('midCarousel');
+    initCarousel('rightCarousel');
+    initCarousel('mobileCarousel',5000);
+
+    // ===== ICON ACTIONS =====
+    function attachIconEvents(prefix){
+      document.getElementById(`${prefix}searchIcon`).addEventListener("click", ()=>{
+        const val = document.getElementById(`${prefix}searchInput`).value.trim();
+        if(val) alert("Searching for: " + val);
+        else alert("Please enter a search term.");
+      });
+      document.getElementById(`${prefix}cameraIcon`).addEventListener("click", ()=>{
+        alert("Camera search activated 📷");
+      });
+      document.getElementById(`${prefix}voiceIcon`).addEventListener("click", ()=>{
+        alert("Voice search activated 🎤");
+      });
+    }
+
+    attachIconEvents('');
+    attachIconEvents('Mobile');
+  </script>
+  
+  
+  
+  
+  
+  <script>
+const lightingProducts = [
+  {name:"LED Ceiling Light", video:"video1.mp4", images:["led7.png","led8.png"], details:"Modern LED ceiling light with long lifespan and energy efficiency.", price:"9.80 - 15.50", moq:"5 pcs", city:"China", country:"CN", company:"BrightHome Lighting"},
+  
+  {name:"Room Lamp", video:"video2.mp4", images:["led7.png","led8.png"], details:"Decorative bedside lamp with dimmable warm light.", price:"6.40 - 10.20", moq:"10 pcs", city:"China", country:"CN", company:"LumaLux Decor"},
+  
+  {name:"Door Light Sensor", video:"video3.mp4", images:["led7.png","led8.png"], details:"Smart door light sensor with IP65 waterproof design.", price:"3.50 - 6.00", moq:"20 pcs", city:"China", country:"CN", company:"TechNova Lighting"},
+  
+  {name:"Chandelier Light", video:"video4.mp4", images:["led7.png","led8.png"], details:"Luxury crystal chandelier for dining halls.", price:"55.00 - 120.00", moq:"2 pcs", city:"China", country:"CN", company:"GoldenRay Lightworks"},
+  
+  {name:"Wall LED Lamp", video:"video5.mp4", images:["led7.png","led8.png"], details:"Wall-mounted LED lamp with aluminum body.", price:"7.60 - 12.00", moq:"10 pcs", city:"China", country:"CN", company:"LightCraft Interiors"},
+  
+  {name:"Table Lamp", video:"video6.mp4", images:["led7.png","led8.png"], details:"Desk table lamp with touch sensor brightness control.", price:"8.00 - 15.00", moq:"10 pcs", city:"China", country:"CN", company:"NeoLight Designs"},
+  
+  {name:"Decorative Light", video:"video6.mp4", images:["led7.png","led8.png"], details:"Fairy decorative light for events and weddings.", price:"2.10 - 4.50", moq:"50 pcs", city:"China", country:"CN", company:"Shenzhen Glow Co."},
+  
+  {name:"Smart LED Bulb", video:"video5.mp4", images:["led7.png","led8.png"], details:"Smart LED bulb compatible with Alexa and Google.", price:"3.90 - 6.20", moq:"100 pcs", city:"China", country:"CN", company:"NovaSmart Light Ltd."},
+  
+  {name:"Flood Light", video:"video4.mp4", images:["led7.png","led8.png"], details:"High power waterproof LED flood light.", price:"18.00 - 32.00", moq:"5 pcs", city:"China", country:"CN", company:"RayPro Electric"},
+  
+  {name:"Downlight", video:"video3.mp4", images:["led7.png","led8.png"], details:"Recessed LED downlight with aluminum housing.", price:"5.10 - 8.80", moq:"15 pcs", city:"China", country:"CN", company:"EcoLite Systems"},
+  
+  {name:"Pendant Light", video:"video2.mp4", images:["led7.png","led8.png"], details:"Pendant light for kitchens and dining rooms.", price:"15.00 - 28.00", moq:"3 pcs", city:"China", country:"CN", company:"LuxArt Lighting"},
+  
+  {name:"Emergency Light", video:"video1.mp4", images:["led7.png","led8.png"], details:"Rechargeable LED emergency light, 6hr backup.", price:"10.50 - 19.80", moq:"10 pcs", city:"China", country:"CN", company:"SafeBright Co."}
+];
+
+const perfumeProducts = [
+  {name:"Royal Oud Perfume", video:"perfume1.mp4", images:["perfumech1.png","perfumech2.png"], details:"Luxury oud perfume for men with oriental woody notes.", price:"59.00 - 120.00", moq:"5 bottles", city:"France", country:"FR", company:"Maison Royale"},
+  
+  {name:"Rose Essence", video:"perfume2.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Delicate rose floral fragrance with long-lasting freshness.", price:"38.00 - 60.00", moq:"10 bottles", city:"France", country:"FR", company:"Fleur Parfum"},
+  
+  {name:"Amber Glow", video:"perfume3.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Warm amber scent with touch of vanilla and spice.", price:"42.00 - 80.00", moq:"6 bottles", city:"France", country:"FR", company:"AmberLux"},
+  
+  {name:"Blue Mist", video:"perfume4.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Fresh aquatic fragrance ideal for summer days.", price:"30.00 - 55.00", moq:"8 bottles", city:"France", country:"FR", company:"AquaScents"},
+  
+  {name:"Night Bloom", video:"perfume5.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Enchanting night fragrance with jasmine and musk.", price:"45.00 - 70.00", moq:"10 bottles", city:"France", country:"FR", company:"Noir Essence"},
+  
+  {name:"Gold Oud", video:"perfume6.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Premium oud fragrance with luxurious bottle design.", price:"85.00 - 150.00", moq:"3 bottles", city:"France", country:"FR", company:"Elite Oud"},
+  
+  {name:"Citrus Breeze", video:"perfume6.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Refreshing citrus perfume perfect for daily wear.", price:"28.00 - 50.00", moq:"12 bottles", city:"France", country:"FR", company:"FreshAura"},
+  
+  {name:"Velvet Musk", video:"perfume5.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Soft musk base blended with smooth vanilla essence.", price:"40.00 - 75.00", moq:"8 bottles", city:"France", country:"FR", company:"MuskHouse"},
+  
+  {name:"Ocean Pearl", video:"perfume4.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Elegant marine notes with ambergris undertone.", price:"52.00 - 90.00", moq:"6 bottles", city:"France", country:"FR", company:"Pearl Essence"},
+  
+  {name:"Mystic Oud", video:"perfume3.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Rich smoky oud with patchouli and sandalwood.", price:"75.00 - 130.00", moq:"5 bottles", city:"France", country:"FR", company:"Myst Oud"},
+  
+  {name:"Lily Blossom", video:"perfume2.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Elegant lily floral scent for women.", price:"36.00 - 68.00", moq:"10 bottles", city:"France", country:"FR", company:"Bloom Perfume"},
+  
+  {name:"Wood Essence", video:"perfume1.mp4",  images:["perfumech1.png","perfumech2.png"], details:"Woody fragrance with cedar and sandalwood blend.", price:"58.00 - 95.00", moq:"5 bottles", city:"France", country:"FR", company:"Essenza Co."}
+];
+
+function createCard(prod){
+  const card=document.createElement('div');
+  card.className='card';
+  card.innerHTML=`
+    <div class="media">
+      <video src="${prod.video}" class="active" autoplay muted loop playsinline></video>
+      ${prod.images.map(src=>`<img src="${src}?w=1200&q=80&auto=format">`).join('')}
+      <button class="arrow left">‹</button>
+      <button class="arrow right">›</button>
+      <button class="volume-btn">🔇</button>
+      <div class="dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="city">${prod.city}</div>
+      <div class="title">${prod.name}</div>
+      <div class="details">${prod.details} more...</div>
+      <div class="price">AED ${prod.price}</div>
+      <div class="moq">Min. Order: ${prod.moq}</div>
+      <div class="supplier">1 yr, <span>Country:</span> 🇨🇳 ${prod.country}</div>
+      <div class="supplier"><span>Company:</span> ${prod.company}</div>
+      <button class="contact-btn">Contact Supplier</button>
+    </div>
+  `;
+
+  const mediaEls=[...card.querySelectorAll('video,img')];
+  const dots=[...card.querySelectorAll('.dot')];
+  const videoEl=mediaEls[0];
+  const leftBtn=card.querySelector('.arrow.left');
+  const rightBtn=card.querySelector('.arrow.right');
+  const volBtn=card.querySelector('.volume-btn');
+  let index=0;
+
+  function showMedia(i){
+    mediaEls.forEach((m,idx)=>m.classList.toggle('active',idx===i));
+    dots.forEach((d,idx)=>d.classList.toggle('active',idx===i));
+    if(mediaEls[i].tagName.toLowerCase()==='video'){
+      mediaEls[i].play().catch(()=>{});
+    }
+  }
+
+  rightBtn.onclick=()=>{index=(index+1)%mediaEls.length;showMedia(index);}
+  leftBtn.onclick=()=>{index=(index-1+mediaEls.length)%mediaEls.length;showMedia(index);}
+  dots.forEach((d,i)=>d.onclick=()=>{index=i;showMedia(index);});
+  volBtn.onclick=()=>{
+    videoEl.muted=!videoEl.muted;
+    volBtn.textContent=videoEl.muted?'🔇':'🔊';
+  };
+  return card;
+}
+
+lightingProducts.forEach(p=>document.getElementById('lighting-container').appendChild(createCard(p)));
+perfumeProducts.forEach(p=>document.getElementById('perfume-container').appendChild(createCard(p)));
+</script>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<!-- brands start -->
+  <script>
+    const track = document.getElementById('brandTrack');
+    const dotsContainer = document.getElementById('dots');
+    const leftArrow = document.querySelector('.arrow.left');
+    const rightArrow = document.querySelector('.arrow.right');
+    const cards = document.querySelectorAll('.brand-card');
+
+    let currentSlide = 0;
+    let cardsPerView = window.innerWidth <= 768 ? 3 : 6;
+    const totalSlides = Math.ceil(cards.length / cardsPerView);
+
+    function updateDots() {
+      dotsContainer.innerHTML = '';
+      for (let i = 0; i < totalSlides; i++) {
+        const dot = document.createElement('span');
+        dot.classList.add('dot');
+        if (i === currentSlide) dot.classList.add('active');
+        dot.addEventListener('click', () => goToSlide(i));
+        dotsContainer.appendChild(dot);
+      }
+    }
+
+    function goToSlide(index) {
+      currentSlide = index;
+      const offset = -index * 100;
+      track.style.transform = `translateX(${offset}%)`;
+      updateDots();
+    }
+
+    rightArrow.addEventListener('click', () => {
+      currentSlide = (currentSlide + 1) % totalSlides;
+      goToSlide(currentSlide);
+    });
+
+    leftArrow.addEventListener('click', () => {
+      currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+      goToSlide(currentSlide);
+    });
+
+    window.addEventListener('resize', () => {
+      cardsPerView = window.innerWidth <= 768 ? 3 : 6;
+      goToSlide(0);
+      updateDots();
+    });
+
+    updateDots();
+    goToSlide(0);
+  </script>
+  <!-- brands end -->
+  
+  
+<!-- ceo section start -->
+  
+  
+<!-- ceo section ends -->
+  
+  
+  
+  
+</body>
+</html>
